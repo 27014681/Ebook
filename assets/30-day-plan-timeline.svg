@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#ffffff" />
+  <text x="600" y="70" text-anchor="middle" font-family="Arial" font-size="34" fill="#1f2933">30‑Day IR35 Action Plan</text>
+
+  <line x1="150" y1="200" x2="1050" y2="200" stroke="#9aa5b1" stroke-width="4" />
+
+  <circle cx="200" cy="200" r="18" fill="#2f70ff" />
+  <text x="200" y="160" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Week 1</text>
+  <text x="200" y="240" text-anchor="middle" font-family="Arial" font-size="14" fill="#52606d">Baseline</text>
+
+  <circle cx="450" cy="200" r="18" fill="#2f70ff" />
+  <text x="450" y="160" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Week 2</text>
+  <text x="450" y="240" text-anchor="middle" font-family="Arial" font-size="14" fill="#52606d">Align practices</text>
+
+  <circle cx="700" cy="200" r="18" fill="#2f70ff" />
+  <text x="700" y="160" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Week 3</text>
+  <text x="700" y="240" text-anchor="middle" font-family="Arial" font-size="14" fill="#52606d">Strengthen evidence</text>
+
+  <circle cx="950" cy="200" r="18" fill="#2f70ff" />
+  <text x="950" y="160" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Week 4</text>
+  <text x="950" y="240" text-anchor="middle" font-family="Arial" font-size="14" fill="#52606d">Review & plan</text>
+
+  <rect x="120" y="320" width="960" height="380" rx="16" fill="#f7fafc" stroke="#9aa5b1" stroke-width="2" />
+  <text x="600" y="370" text-anchor="middle" font-family="Arial" font-size="22" fill="#1f2933">Key Outputs by Day 30</text>
+  <text x="600" y="420" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">• Engagement summaries for each client</text>
+  <text x="600" y="460" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">• Evidence folder with milestones and decisions</text>
+  <text x="600" y="500" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">• Working practices aligned to contract terms</text>
+  <text x="600" y="540" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">• Review cadence and new‑engagement checklist</text>
+</svg>

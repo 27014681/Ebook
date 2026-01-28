@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#ffffff" />
+  <text x="600" y="70" text-anchor="middle" font-family="Arial" font-size="34" fill="#1f2933">Inside vs Outside IR35: Practical Comparison</text>
+
+  <rect x="80" y="140" width="520" height="580" rx="16" fill="#e8f1ff" stroke="#2f70ff" stroke-width="3" />
+  <text x="340" y="190" text-anchor="middle" font-family="Arial" font-size="24" fill="#1f2933">Outside IR35</text>
+  <text x="140" y="250" font-family="Arial" font-size="18" fill="#1f2933">• Outcome-focused delivery</text>
+  <text x="140" y="290" font-family="Arial" font-size="18" fill="#1f2933">• Autonomy over methods</text>
+  <text x="140" y="330" font-family="Arial" font-size="18" fill="#1f2933">• Substitution credible</text>
+  <text x="140" y="370" font-family="Arial" font-size="18" fill="#1f2933">• Business risk carried</text>
+  <text x="140" y="410" font-family="Arial" font-size="18" fill="#1f2933">• Invoices for services</text>
+  <text x="140" y="450" font-family="Arial" font-size="18" fill="#1f2933">• Limited team integration</text>
+  <text x="140" y="490" font-family="Arial" font-size="18" fill="#1f2933">• Flexibility over time</text>
+
+  <rect x="600" y="140" width="520" height="580" rx="16" fill="#fff4e6" stroke="#f59e0b" stroke-width="3" />
+  <text x="860" y="190" text-anchor="middle" font-family="Arial" font-size="24" fill="#1f2933">Inside IR35</text>
+  <text x="660" y="250" font-family="Arial" font-size="18" fill="#1f2933">• Role-focused delivery</text>
+  <text x="660" y="290" font-family="Arial" font-size="18" fill="#1f2933">• Client-led control</text>
+  <text x="660" y="330" font-family="Arial" font-size="18" fill="#1f2933">• Substitution limited</text>
+  <text x="660" y="370" font-family="Arial" font-size="18" fill="#1f2933">• Reduced business risk</text>
+  <text x="660" y="410" font-family="Arial" font-size="18" fill="#1f2933">• PAYE deductions</text>
+  <text x="660" y="450" font-family="Arial" font-size="18" fill="#1f2933">• Higher integration</text>
+  <text x="660" y="490" font-family="Arial" font-size="18" fill="#1f2933">• Lower flexibility</text>
+</svg>

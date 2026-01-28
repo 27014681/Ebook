@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#ffffff" />
+  <text x="600" y="80" text-anchor="middle" font-family="Arial" font-size="36" fill="#1f2933">IR35 Working Relationship Overview</text>
+
+  <rect x="120" y="180" width="360" height="200" rx="16" fill="#e8f1ff" stroke="#2f70ff" stroke-width="3" />
+  <text x="300" y="230" text-anchor="middle" font-family="Arial" font-size="24" fill="#1f2933">Outside IR35</text>
+  <text x="300" y="270" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Outcome-based delivery</text>
+  <text x="300" y="300" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Control over approach</text>
+  <text x="300" y="330" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Genuine substitution</text>
+
+  <rect x="720" y="180" width="360" height="200" rx="16" fill="#fff4e6" stroke="#f59e0b" stroke-width="3" />
+  <text x="900" y="230" text-anchor="middle" font-family="Arial" font-size="24" fill="#1f2933">Inside IR35</text>
+  <text x="900" y="270" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Role-based delivery</text>
+  <text x="900" y="300" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Client-led control</text>
+  <text x="900" y="330" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Limited substitution</text>
+
+  <line x1="480" y1="280" x2="720" y2="280" stroke="#6b7280" stroke-width="3" />
+  <polygon points="720,280 700,268 700,292" fill="#6b7280" />
+
+  <rect x="200" y="460" width="800" height="220" rx="16" fill="#f7fafc" stroke="#9aa5b1" stroke-width="2" />
+  <text x="600" y="510" text-anchor="middle" font-family="Arial" font-size="22" fill="#1f2933">Core Indicators HMRC Considers</text>
+  <text x="600" y="550" text-anchor="middle" font-family="Arial" font-size="18" fill="#1f2933">Control • Substitution • Mutuality of Obligation</text>
+  <text x="600" y="590" text-anchor="middle" font-family="Arial" font-size="16" fill="#52606d">Use these indicators to compare contract terms with day-to-day reality.</text>
+</svg>
